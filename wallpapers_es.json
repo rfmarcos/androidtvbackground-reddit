@@ -1,17 +1,5 @@
 [
     {
-        "title": "Wallpaper: Buddy",
-        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Buddy.jpg"
-    },
-    {
-        "title": "Wallpaper: Bronca Navidad",
-        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Bronca_Navidad.jpg"
-    },
-    {
-        "title": "Wallpaper: Verity. La sombra de un enga\u00f1o",
-        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Verity._La_sombra_de_un_enga\u00f1o.jpg"
-    },
-    {
         "title": "Wallpaper: Clayface",
         "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Clayface.jpg"
     },
@@ -20,16 +8,8 @@
         "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/El_Se\u00f1or_de_los_Anillos__Los_Anillos_de_Poder.jpg"
     },
     {
-        "title": "Wallpaper: Madden",
-        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Madden.jpg"
-    },
-    {
         "title": "Wallpaper: Yellowjackets",
         "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Yellowjackets.jpg"
-    },
-    {
-        "title": "Wallpaper: Yo soy Rocky",
-        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Yo_soy_Rocky.jpg"
     },
     {
         "title": "Wallpaper: Sandokan",
@@ -48,12 +28,32 @@
         "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Dom\u00e9nica_Montero.jpg"
     },
     {
+        "title": "Wallpaper: Los juegos del hambre  Amanecer en la cosecha",
+        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Los_juegos_del_hambre__Amanecer_en_la_cosecha.jpg"
+    },
+    {
+        "title": "Wallpaper: South Park",
+        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/South_Park.jpg"
+    },
+    {
+        "title": "Wallpaper: Mosquito Bowl  Un partido en plena guerra",
+        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Mosquito_Bowl__Un_partido_en_plena_guerra.jpg"
+    },
+    {
         "title": "Wallpaper: VisionQuest",
         "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/VisionQuest.jpg"
     },
     {
         "title": "Wallpaper: Hermanastras",
         "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Hermanastras.jpg"
+    },
+    {
+        "title": "Wallpaper: El precio de la red",
+        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/El_precio_de_la_red.jpg"
+    },
+    {
+        "title": "Wallpaper: Dune  Parte tres",
+        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Dune__Parte_tres.jpg"
     },
     {
         "title": "Wallpaper: Stuart no consigue salvar el universo",
@@ -64,10 +64,6 @@
         "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Tierra_de_mafiosos.jpg"
     },
     {
-        "title": "Wallpaper: The Chosen  Los elegidos ",
-        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/The_Chosen__Los_elegidos_.jpg"
-    },
-    {
         "title": "Wallpaper: Dexter  Resurrecci\u00f3n",
         "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Dexter__Resurrecci\u00f3n.jpg"
     },
@@ -76,12 +72,20 @@
         "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Spider-Man__Brand_New_Day.jpg"
     },
     {
+        "title": "Wallpaper: Wicker",
+        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Wicker.jpg"
+    },
+    {
         "title": "Wallpaper: One Piece",
         "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/One_Piece.jpg"
     },
     {
-        "title": "Wallpaper: Los Juegos del Hambre  Amanecer en la cosecha",
-        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Los_Juegos_del_Hambre__Amanecer_en_la_cosecha.jpg"
+        "title": "Wallpaper: Whalefall",
+        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Whalefall.jpg"
+    },
+    {
+        "title": "Wallpaper: El camino del peque\u00f1o guerrero",
+        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/El_camino_del_peque\u00f1o_guerrero.jpg"
     },
     {
         "title": "Wallpaper: En el coraz\u00f3n de la bestia",
@@ -92,12 +96,8 @@
         "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/As\u00ed_aprender\u00e1s.jpg"
     },
     {
-        "title": "Wallpaper: La mangosta",
-        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/La_mangosta.jpg"
-    },
-    {
-        "title": "Wallpaper: Marshals  Una historia de Yellowstone",
-        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Marshals__Una_historia_de_Yellowstone.jpg"
+        "title": "Wallpaper: La otra madre",
+        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/La_otra_madre.jpg"
     },
     {
         "title": "Wallpaper: Ahora los suegros son ellos",
@@ -112,6 +112,10 @@
         "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/El_se\u00f1or_de_las_moscas.jpg"
     },
     {
+        "title": "Wallpaper: Sweetpea",
+        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Sweetpea.jpg"
+    },
+    {
         "title": "Wallpaper: La Odisea",
         "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/La_Odisea.jpg"
     },
@@ -120,16 +124,8 @@
         "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Guardi\u00e1n_de_mi_vida.jpg"
     },
     {
-        "title": "Wallpaper: La historia de Derry",
-        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/La_historia_de_Derry.jpg"
-    },
-    {
         "title": "Wallpaper: Percy Jackson y los dioses del Olimpo",
         "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Percy_Jackson_y_los_dioses_del_Olimpo.jpg"
-    },
-    {
-        "title": "Wallpaper: El Precio de la Red",
-        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/El_Precio_de_la_Red.jpg"
     },
     {
         "title": "Wallpaper: CIA",
@@ -144,19 +140,23 @@
         "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Tulsa_King.jpg"
     },
     {
+        "title": "Wallpaper: Breeder",
+        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Breeder.jpg"
+    },
+    {
         "title": "Wallpaper: Resident Evil",
         "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Resident_Evil.jpg"
     },
     {
-        "title": "Wallpaper: Perfectos mentirosos",
-        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Perfectos_mentirosos.jpg"
+        "title": "Wallpaper: Vengadores  Doomsday",
+        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Vengadores__Doomsday.jpg"
     },
     {
-        "title": "Wallpaper: El mot\u00edn",
-        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/El_mot\u00edn.jpg"
+        "title": "Wallpaper: Hechizo  Bienvenidos a Hexe",
+        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Hechizo__Bienvenidos_a_Hexe.jpg"
     },
     {
-        "title": "Wallpaper: Fall 2  Deadpoint",
-        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Fall_2__Deadpoint.jpg"
+        "title": "Wallpaper: Puedes verlo todo",
+        "url": "https://raw.githubusercontent.com/rfmarcos/androidtvbackground-reddit/main/tmdb_backgrounds/es/Puedes_verlo_todo.jpg"
     }
 ]
