@@ -1,5 +1,16 @@
 # AndroidTVBackground-Reddit
 
+> [!IMPORTANT]
+> **This repository is archived and replaced by [Sofadrop](https://github.com/rfmarcos/sofadrop).**
+>
+> Reddit no longer allows Android TV launchers (such as Projectivy Launcher) to load wallpaper images from subreddits, so weekly automatic updates and Reddit uploads have been discontinued.
+>
+> This project evolved into **[Sofadrop](https://github.com/rfmarcos/sofadrop)** — a native Android TV / Google TV app that generates movie & TV show wallpapers locally on your TV, works as a screensaver, home screen channels, and native wallpaper plugin for Projectivy Launcher and Monet Launcher.
+>
+> * 📱 **[Google Play](https://play.google.com/store/apps/details?id=com.rfmarcos.sofadrop)**
+> * 📦 **[GitHub Releases (APK)](https://github.com/rfmarcos/sofadrop/releases/latest)** · Downloader code: **`7882519`**
+> * 🎬 Demo: **[English](https://www.youtube.com/watch?v=kLd2bOt7i34)** · **[Español](https://www.youtube.com/watch?v=yhAU5KOML9w)**
+
 Automatically generate **4K Android TV wallpapers** from **TMDB trending and popular movies & TV shows**, in several languages, and publish them for dedicated **Reddit subreddits**. Designed as dynamic backgrounds for Android TV launchers such as *Projectivy Launcher*.
 
 ![Toy Story 5 wallpaper](docs/images/hero_toy_story_5_en.jpg)
@@ -81,10 +92,10 @@ tmdb_backgrounds/<lang>/*.jpg + wallpapers_<lang>.json committed to main
 Reddit publication reads the manifest
 ```
 
-### 🕒 Automatic updates
+### 🕒 Manual updates (schedule disabled)
 
-The [`Generate Wallpapers and Commit`](.github/workflows/upload_wallpapers.yml) workflow runs **every Monday at 09:00 UTC** (and on demand from the *Actions* tab).
-It is a matrix with one job per language (EN → ES → BR) that run **one after another**, each committing its own folder and manifest, so they never conflict when pushing.
+The weekly schedule in [`Generate Wallpapers and Commit`](.github/workflows/upload_wallpapers.yml) has been disabled as this repository is archived.
+The workflow can still be triggered manually (`workflow_dispatch`) from the *Actions* tab if you fork this repository. It runs a matrix with one job per language (EN → ES → BR) **one after another**, each committing its own folder and manifest, so they never conflict when pushing.
 
 ### 🎯 Title selection
 

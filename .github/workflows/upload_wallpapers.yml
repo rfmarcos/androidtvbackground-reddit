@@ -1,8 +1,6 @@
 name: Generate Wallpapers and Commit
 
 on:
-  schedule:
-    - cron: '0 9 * * 1'  # Every Monday at 9:00 UTC
   workflow_dispatch:
 
 # Never run two generations at the same time (they all push to main)
